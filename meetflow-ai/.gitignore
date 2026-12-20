@@ -1,0 +1,16 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.db
+*.db-*
+node_modules/
+dist/
+coverage/
+backend/storage/*
+!backend/storage/.gitkeep
+*.log
+.local-cache/
+
+*.tsbuildinfo

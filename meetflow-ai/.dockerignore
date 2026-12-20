@@ -1,0 +1,11 @@
+.git
+.env
+.venv
+.local-cache
+**/__pycache__
+**/node_modules
+**/dist
+**/*.db*
+**/*.tsbuildinfo
+backend/storage/*
+!backend/storage/.gitkeep

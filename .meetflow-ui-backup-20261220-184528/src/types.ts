@@ -1,0 +1,11 @@
+export type User={id:number;name:string;email:string}
+export type Meeting={id:number;title:string;description:string;kind:string;language:string;notes:string;consent:boolean;created_at:string;participants:string[];duration:number;has_audio:boolean;status:string;job_id:number|null;summary:string;task_count:number;report:Report|null;decisions:{text:string;evidence:string}[]}
+export type Report={executive:string;detailed:string;topics:string[];points:string[];risks:string[];followups:string[]}
+export type TaskStatus='To Do'|'In Progress'|'Completed'|'Blocked'
+export type Priority='Low'|'Medium'|'High'|'Urgent'
+export type Task={id:number;meeting_id:number|null;title:string;description:string;assignee:string;deadline:string|null;priority:Priority;status:TaskStatus;needs_review:boolean;created_at:string}
+export type Job={id:number;meeting_id:number;status:string;stages:Record<string,string>;error:string|null}
+export type Segment={id:number;start:number;end:number;text:string;speaker:string|null;confirmed:boolean}
+export type Transcript={language:string;speaker_mode:string;segments:Segment[]}
+export type Analytics={meetings:number;duration:number;tasks:number;completed:number;pending:number;activity:Record<string,number>;workload:Record<string,number>}
+export type Preferences={default_language:string;summary_style:string;keep_audio:boolean;notifications:boolean}
